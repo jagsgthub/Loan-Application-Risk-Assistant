@@ -1,0 +1,50 @@
+# SAMPLE BANK LOAN POLICY
+# Loan Application Risk Assistant
+# IMPORTANT: Mock data created only for this educational project. Not actual bank policy.
+
+## 1. LOAN ELIGIBILITY CRITERIA
+Minimum age: 21 years.
+Maximum age: 60 years.
+Minimum monthly income: INR 25,000.
+Minimum credit score: 650.
+Salaried applicants should have at least 6 months of employment.
+Self-employed applicants should have at least 2 years (24 months) of business experience.
+Maximum FOIR (Fixed Obligation to Income Ratio): 50%.
+Applicants must provide valid personal, income and employment information.
+
+## 2. REQUIRED DOCUMENTS
+All applicants must provide:
+- PAN Card.
+- Aadhaar Card or other valid address proof.
+- Last 6 months bank statements.
+Salaried applicants must also provide:
+- Last 3 months salary slips.
+- Employment proof.
+Self-employed applicants must also provide:
+- Last 2 years income tax returns.
+- Business registration proof.
+Missing or invalid documents must be flagged for manual review or correction.
+
+## 3. MOCK LOAN INTEREST RATES AND TENURE
+These annual interest rates are illustrative mock values, not actual bank rates:
+- 1 year: 10.0% annual interest.
+- 2 years: 10.5% annual interest.
+- 3 years: 11.0% annual interest.
+- 4 years: 11.5% annual interest.
+- 5 years: 12.0% annual interest.
+Minimum loan tenure: 1 year. Maximum loan tenure: 5 years.
+Monthly EMI is calculated using the reducing-balance EMI formula from loan amount, annual interest rate and tenure. EMI is a calculation, not a fixed policy amount. Rates are subject to verification.
+
+## 4. RISK INDICATORS
+Flag monthly income below INR 25,000; credit score below 650; missing required documents; employment duration below the required period; FOIR above 50%; invalid or inconsistent applicant information; and missing credit or income information.
+Risk indicators must be explained using available applicant data and retrieved policy clauses.
+
+## 5. HUMAN APPROVAL POLICY
+The AI assistant must never independently approve or reject a loan. It may recommend:
+- Eligible for further review.
+- Additional information required.
+- Not eligible under the provided mock policy.
+The final lending decision must always be made by an authorized human loan officer.
+
+## 6. CONFIDENCE AND ERROR HANDLING
+Identify missing information. Avoid unsupported conclusions. Explain recommendations. Flag low-confidence responses for human review. Never invent applicant information or policy rules.
